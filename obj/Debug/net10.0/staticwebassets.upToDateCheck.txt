@@ -1,0 +1,8 @@
+wwwroot\assets\css\main.css
+wwwroot\assets\images\featured-listing-1.jpg
+wwwroot\assets\images\featured-listing-2.jpg
+wwwroot\assets\images\featured-listing-3.jpg
+wwwroot\assets\images\featured-listing-4.jpg
+wwwroot\assets\scss\main.scss
+wwwroot\assets\scss\pages\_home.scss
+C:\Users\morning\source\repos\Careers wab site\Careers wab site\wwwroot\assets\css\main.css

@@ -1,0 +1,95 @@
+﻿@using Careers_wab_site.Models
+@{
+    Layout = "_Layout";
+}
+@model List<Card>
+
+    <main>
+        <section id="hero-sec">
+            <div class="container">
+                <div class="container-summary">
+                    <h4>A Powerful Career Website Template</h4>
+                    <span>Find your dream jobs in our powerful career website template.</span>
+                </div>
+                <div class="container-info">
+                    <input placeholder="job,title,keywords" type="text">
+                    <select>
+                        <option> anywhere</option>
+                        <option>toronta</option>
+                        <option>kansas</option>
+                        <option>Ontario</option>
+                    </select>
+                    <select>
+                        <option>Part time</option>
+                        <option>FullTime</option>
+                        <option>FreeLancer</option>
+                    </select>
+                    <div class="btn">
+                        <button><i class="fa-solid fa-magnifying-glass"></i>Search Button</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="statics-sec">
+            <div class="top-sec">
+                <h5>Careers Statistics</h5>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita unde officiis recusandae sequi
+                    excepturi corrupti.
+                </p>
+            </div>
+            <div class="btm-sec">
+                <div class="text">
+                    <h4>1,930</h4>
+                    <span>Candidates</span>
+                </div>
+                <div class="text">
+                    <h4>1,930</h4>
+                    <span>Candidates</span>
+                </div>
+                <div class="text">
+                    <h4>1,930</h4>
+                    <span>Candidates</span>
+                </div>
+                <div class="text">
+                    <h4>1,930</h4>
+                    <span>Candidates</span>
+                </div>
+            </div>
+        </section>
+        <section id="list-sec">
+            <div class="top-sec">
+                <h4>109,234 Job Listed</h4>
+            </div>
+            <div class="btm-sec">
+            @foreach (var item in Model)
+            {
+                <div class="card">
+                    <div class="card-image">
+                        <img src="~/assets/images/" alt="">
+                    </div>
+                    <div class="card-info">
+                        <div class="btn">
+                            <button>FreeLan</button>
+                        </div>
+                        <div class="txt">
+                            <a href="">@item.Name</a>
+                            <span>Publisher:<span> John Stewart</span>In: <span>Design</span></span>
+                        </div>
+                    </div>
+                    <div class="card-area">
+                        <p>@item.Country</p>
+                        <p>@item.City</p>
+                    </div>
+                    <div class="card-prices">
+                        <span class="lower">@item.Price</span>
+                        <span class="higher">— $100k</span>
+                    </div>
+                </div>
+            }
+
+                
+               
+        </section>
+    </main>
+   

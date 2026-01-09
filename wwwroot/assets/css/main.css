@@ -1,0 +1,272 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: serif;
+}
+
+header {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+header .top-header {
+  padding: 10px;
+  width: 95%;
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+}
+header .top-header nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  list-style: none;
+}
+header .top-header nav ul li a {
+  text-decoration: none;
+  color: black;
+  font-family: serif;
+  font-size: 16px;
+}
+header .top-header_btn button {
+  padding: 10px 20px;
+  border-radius: 6px;
+  color: aliceblue;
+  background-color: blue;
+  border: none;
+}
+header .top-header_btn button i {
+  font-size: 16px;
+}
+header .top-header .fa-bars {
+  display: none;
+}
+
+#hero-sec {
+  width: 100%;
+  height: 110vh;
+  background-image: url(https://preview.colorlib.com/theme/careers/images/hero_1.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+#hero-sec .container {
+  position: absolute;
+  width: 85%;
+  top: 30%;
+  left: 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+}
+#hero-sec .container-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 5px;
+}
+#hero-sec .container-summary h4 {
+  font-family: serif;
+  font-size: 30px;
+  font-weight: 700;
+  color: aliceblue;
+}
+#hero-sec .container-summary span {
+  font-family: serif;
+  font-size: 18px;
+  color: rgb(124, 135, 135);
+}
+#hero-sec .container-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+}
+#hero-sec .container-info input {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+}
+#hero-sec .container-info select {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 10px;
+}
+#hero-sec .container-info .btn button {
+  padding: 10px 20px;
+  border: none;
+  color: aliceblue;
+  background-color: blue;
+  border-radius: 10px;
+}
+
+#statics-sec {
+  width: 100%;
+  height: auto;
+  background-color: rgb(6, 85, 255);
+  color: aliceblue;
+  font-family: serif;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 0px 30px;
+}
+#statics-sec .top-sec {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+#statics-sec .top-sec h5 {
+  font-size: 30px;
+  font-weight: 700;
+}
+#statics-sec .top-sec p {
+  width: 50%;
+  font-size: 20px;
+}
+#statics-sec .btm-sec {
+  display: flex;
+  width: 80%;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding-bottom: 20px;
+  align-items: center;
+}
+#statics-sec .btm-sec .text {
+  width: 24%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+#statics-sec .btm-sec .text h4 {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-size: 22px;
+}
+#statics-sec .btm-sec .text span {
+  font-size: 18px;
+}
+
+#list-sec {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+#list-sec .top-sec h4 {
+  font-family: serif;
+  font-size: 30px;
+  font-weight: 700;
+}
+#list-sec .btm-sec {
+  display: flex;
+  flex-wrap: wrap;
+  width: 90%;
+  justify-content: space-between;
+}
+#list-sec .btm-sec .card {
+  width: 88%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#list-sec .btm-sec .card-info .btn button {
+  padding: 2px 4px;
+  color: aliceblue;
+  background-color: blue;
+  border: none;
+  border-radius: 4px;
+}
+#list-sec .btm-sec .card-info .txt {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: serif;
+  font-size: 16px;
+}
+#list-sec .btm-sec .card-info .txt a {
+  text-decoration: none;
+  color: black;
+}
+#list-sec .btm-sec .card-info .txt a:hover {
+  text-decoration: underline;
+  color: blue;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  padding: 10px;
+  background-color: beige;
+}
+footer span {
+  font-family: serif;
+  font-size: 16px;
+}
+
+@media screen and (min-width: 300px) and (max-width: 576px) {
+  header .top-header .fa-bars {
+    display: block;
+  }
+  #statics-sec .btm-sec {
+    flex-direction: column;
+  }
+  #statics-sec .btm-sec .text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+  }
+  #hero-sec .container {
+    width: 100%;
+  }
+  #hero-sec .container-summary {
+    width: 60%;
+  }
+  #hero-sec .container-info {
+    flex-direction: column;
+  }
+  #list-sec .btm-sec .card-info .txt a {
+    font-size: 12px;
+  }
+  #list-sec .btm-sec .card-info .txt span {
+    font-size: 12px;
+  }
+  #list-sec .btm-sec .card-prices span {
+    font-size: 12px;
+  }
+}
+@media screen and (min-width: 577px) and (max-width: 1024px) {
+  header .top-header {
+    margin-top: 20px;
+  }
+  header .top-header .fa-bars {
+    display: block;
+  }
+  #statics-sec .btm-sec {
+    flex-direction: column;
+  }
+  #statics-sec .btm-sec .text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    width: 40%;
+  }
+}
